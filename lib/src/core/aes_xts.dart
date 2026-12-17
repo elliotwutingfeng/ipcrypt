@@ -20,7 +20,7 @@ Uint8List encryptBlockXts(
   Uint8List key,
   Uint8List tweak,
   Uint8List plaintext,
-) => AESInXTSMode(key, tweak).encrypt(plaintext);
+) => AES.xts(key).encrypt(plaintext, tweak: tweak);
 
 /// Decrypt a single block using AES-XTS mode.
 /// The decryption process is the inverse of encryption.
@@ -35,4 +35,4 @@ Uint8List decryptBlockXts(
   Uint8List key,
   Uint8List tweak,
   Uint8List ciphertext,
-) => AESInXTSMode(key, tweak).decrypt(ciphertext);
+) => AES.xts(key).decrypt(ciphertext, tweak: tweak);

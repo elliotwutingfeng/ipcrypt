@@ -8,7 +8,7 @@ A Dart implementation of the IP address encryption and obfuscation methods speci
 
 ## Requirements
 
-- **Dart SDK:** 3.13+
+- **Dart SDK:** 3.14+
 
 ## Overview
 

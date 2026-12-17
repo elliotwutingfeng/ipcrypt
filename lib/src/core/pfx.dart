@@ -50,7 +50,7 @@ String pfx(String ip, Uint8List key, bool encrypt) {
     final Uint8List e2 = encryptBlockEcb(k2, paddedPrefix);
 
     // XOR the two encryptions
-    final Uint8List e = xor(e1, e2);
+    final Uint8List e = XOR(e1).encrypt(e2);
 
     // We only need the least significant bit of byte 15
     final int cipherBit = e[15] & 1;
